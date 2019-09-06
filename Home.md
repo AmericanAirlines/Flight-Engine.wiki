@@ -27,4 +27,4 @@ We're big on attending hackathons, sharing our tech, and helping students have a
 
 
 
-If you're interested in having AA attend your hackathon, please reach out to [caroline.blades@aa.com](mailto:caroline.blades@aa.com?subject=Hackathons)
+If you're interested in having AA attend your hackathon, please reach out to [spencer.kaiser@aa.com](mailto:spencer.kaiser@aa.com?subject=Student%20Hackathon%20Sponsorship%20Inquiry)
