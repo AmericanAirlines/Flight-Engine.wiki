@@ -9,13 +9,20 @@
 ## American Airlines ❤️s Hackathons
 We're big on attending hackathons, sharing our tech, and helping students have an amazing time. We update this page periodically with a list of our future events. Come join us for a chance to meet our team, learn more about what we do, and win some great prizes!
 
+### 2020
+- [TAMUHack](TAMUHack-2020) 
+
+### 2019
+- [Tech Connext](Tech-Connext-2019) 
+- [HackTX](HackTX-2019) 
+- [TAMUHack](TAMUHack-2019) ✅
+
 ### 2018
 - [TAMUHack](TAMUHack-2018) ✅
 - [Tech Connext](Tech-Connext-2018) ✅
 - [HackTX](HackTX-2018) ✅
 
-### 2019
-- [TAMUHack](TAMUHack-2019) ✅
+
 
 
 If you're interested in having AA attend your hackathon, please reach out to [caroline.blades@aa.com](mailto:caroline.blades@aa.com?subject=Hackathons)
