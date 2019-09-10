@@ -2,35 +2,76 @@
 <img src ="https://www.aa.com/content/images/chrome/rebrand/aa-logo.png">
 </p>
 
-# Tech Connext Judging
-Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the day of travel customer experience with your innovative hacks helping our customers answer the following questions:
-* What can I take with me?
-* How should I get to the airport?
-* When should I leave for the airport?
+# BE Smart Hackathon Challenge
+Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the customer travel experience, boost operational efficiences, improve employee performance (baggage handling, gate agents, etc.) or enhance American's brand image with your innovative hacks!
+
+## General Rules
+Attendees and hacks must adhere to **all** event rules and policies. We reserve the right to perform a technical inspection for any hack.
 
 ## Judging Criteria
-* 34% - Does your app improve the customer experience?
-* 33% - Look and feel, is your app elegant?
-* 33% - Your app story and quality of your pitch
+* **25%** - Likelihood of your app improving customer experience, boosting operational efficiences, improving employee performance or enhancing brand image
+* **25%** - Look and Feel
+* **25%** - Functionality
+* **25%**  - API Utilization (use our [Flight Engine](../) or some other source of data)
+
+## Prizes
+Each team member from the top three teams will receive prizes according to the following:
+
+* **1st Place** 
+	- Miles for (2) round trip economy airfare tickets to most European cities where American flies OR (1) round trip economy ticket to most Asia/Australia/New Zealand cities where American flies (100,000 AAdvantage Miles)<sup>1</sup>
+	- $1500 Scholarship For Spring Semester
+	- AA Branded Computer Backpack
+	- AA Branded Headphones
+
+
+* **2nd Place** 
+	- Miles for (1) round trip economy airfare tickets to most European cities where American flies OR (2) round trip economy tickets to any domestic city where American flies, including Hawaii and Alaska (75,000 AAdvantage Miles)<sup>1</sup>
+	- $1250 Scholarship For Spring Semester
+	- AA Branded Computer Backpack
+	- AA Branded Headphones
+
+* **3rd Place** 
+	- Miles for (1) round trip economy ticket to any domestic city where American flies, including Hawaii and Alaska (50,000 AAdvantage Miles)<sup>1</sup>
+	- $1000 Scholarship For Spring Semester
+	- AA Branded Computer Backpack
+	- AA Branded Headphones
+
+<sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above.
 
 <br/>
 
-# AA API Challenge
-Think your team has what it takes to make a hack that will really impress us? Check out the information below on how to take on our **API Challenge** and get a chance at winning some great prizes!
-
-## General Rules
-Attendees and hacks must adhere to **all** Tech Connext rules and policies. We reserve the right to perform a technical inspection for any hack.
-
-## Judging Criteria
-* **50% - Technical complexity**: How technically complex is your solution? This score will be based on the number of APIs / integrations used. Team must provide the judge API REQUEST and RESPONSE or code review of integration usage. Retrieving flight data through the AA Mock Engine or other API will improve your score.
-* **30% - Quality**: Quality will be determined by the smoothness of your demo. Technical issues and/or crashes will deduct from your score. Proof of automated testing can improve your score.
-* **20% - Look and Feel**: Was your product designed well? Does it have a solid user experience? Is it optimized for multiple screen sizes?
-
-## Prizes
-Each member of the team that wins our API Challenge will receive a **13”, 128GB MacBook Pro**
-
 ### HackWars Invitation
-One lucky team will be invited to participate in Hack Wars VI, an American Airlines internal hackathon in Dallas, Texas in Spring 2019 with approximately 1,000 AA participants and 50 top-tier sponsors. Invitees will be partnered with AA employees in teams of 10 with the potential to win incredible prizes based on hack idea, technical complexity, and sponsor API utilization. The winning team will be selected from the top 3 BE Tech Connext Hackathon teams and the AA API winner. Free flights and accommodation for the event accompany an invitation.
+One lucky team will be invited to participate in Hack Wars VII, an American Airlines internal hackathon in Dallas, Texas in May 2020 with approximately 1,000 AA participants and 50 top-tier sponsors. Invitees will be partnered with AA employees in teams of 10 with the potential to win incredible prizes based on hack idea, technical complexity, and sponsor API utilization. Free flights and accommodation for the event accompany an invitation.
 
 ### So you think you can fly?
-Want to have some fun while getting a chance to win an **Apple TV 4k**? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
+Want to have some fun while getting a chance to win some awesome prizes? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
+
+- First Place: **Apple AirPods**
+
+### Sample Flight Search applications
+
+Here are three sample applications to help you get started. These applications make an API request to our Flight Engine and can provide a framework for your team use.
+
+
+- [iOS](https://github.com/carolinenakaye/BE-Smart-Hack/tree/master/flight-search-ios) 
+- [Android](https://github.com/carolinenakaye/BE-Smart-Hack/tree/master/flight-search-android)
+- [Web](https://github.com/carolinenakaye/BE-Smart-Hack/tree/master/flight-search-web)
+
+## Sponsors
+Learn more about each sponsor, their APIs, challenges and prizes by clicking on the hyperlinks below.
+
+
+1. [Mastercard](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Mastercard.md) - Use Mastercard APIs to create new and seamless customer experiences: identify someone with advanced biometrics, provide personalized recommendations during travel, accept payments from any cards or pay someone in real time
+
+2. [Microsoft](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Microsoft.md) - Microsoft builds world class software supporting Enterprise Business in three Clouds (Azure, Office 365 and Dynamics 365). 
+
+
+3. [Teradata](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Teradata.md) - Teradata delivers real-time, intelligent answers, leveraging 100% of the relevant data, regardless of scale or volume of query. And we do it on-premises, in the cloud, and anywhere in between. It’s called Pervasive Data Intelligence.
+
+
+4. [GitHub](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/GitHub.md) - GitHub provides hosting for software development version control using Git
+
+
+5. [Dynatrace](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Dynatrace.md) - Dynatrace provides application performance management, artificial intelligence for operations, cloud infrastructure monitoring, and digital experience management, with products for the information technology departments and digital business owners of medium and large businesses.
+
+6. [Ntelicor](https://ntelicor.com) - Ntelicor is an IT Staffing and Solutions company.
