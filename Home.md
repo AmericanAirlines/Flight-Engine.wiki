@@ -47,7 +47,7 @@ The American Airlines Development Program for Technology (*ADEPT*) was created t
  - UTA: Fall Engineering Career Fair **9/24**
  - UTD: Career Expo STEM Day **9/25**
 
- #### Jobs.aa.com
+ #### [Jobs.aa.com](https://jobs.aa.com/go/Information-Technology/2537400/)
  Find a role that fits your expertise and apply today!
 
  #### Hackathons
