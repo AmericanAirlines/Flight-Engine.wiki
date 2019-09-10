@@ -16,7 +16,7 @@ We're big on attending hackathons, sharing our tech, and helping students have a
 ### 2019
 - [HackUTD](HackUTD-2019) 
 - [HackTX](HackTX-2019) 
-- [Tech Connext](Tech-Connext-2019) 
+- [BE Smart](BE-Smart-2019) 
 - [TAMUHack](TAMUHack-2019) ✅
 
 ### 2018
