@@ -40,7 +40,7 @@ What we're looking for:
 
 The American Airlines Development Program for Technology (*ADEPT*) was created to develop a technical talent pipeline for Information Technology (IT). The program is designed to promote business and leadership skills, and expose technology recruits to the diverse opportunities American Airlines has to offer. *ADEPT* is a two-year development and rotation program for recruits hired out of college as full-time employees.
 
- You can find more info about the program on the [ADEPT](https://www.americanairlinesitadept.com) site and make sure to come to one of our recruiting events for your chance to meet with your team:
+ You can find more info about the program on the [ADEPT](https://www.americanairlinesitadept.com) site and make sure to come to one of our recruiting events for your chance to meet with our team:
  - ASU: Undergrad recruiting day **9/18**
  - UT: Technology & Science Career Fair **9/19**
  - Rice: Career and Internship Expo **9/24**
