@@ -12,7 +12,7 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 * **25%** - Likelihood of your app improving customer experience, boosting operational efficiences, improving employee performance or enhancing brand image
 * **25%** - Look and Feel
 * **25%** - Functionality
-* **25%**  - API Utilization (use our [Flight Engine](../) or some other source of data)
+* **25%**  - API Utilization (use our [ Flight Engine](../) or some other source of data)
 
 ## Prizes
 Each team member from the top three teams will receive prizes according to the following:
@@ -72,6 +72,6 @@ Learn more about each sponsor, their APIs, challenges and prizes by clicking on 
 4. [GitHub](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/GitHub.md) - GitHub provides hosting for software development version control using Git
 
 
-5. [Dynatrace](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Dynatrace.md) - Dynatrace provides application performance management, artificial intelligence for operations, cloud infrastructure monitoring, and digital experience management, with products for the information technology departments and digital business owners of medium and large businesses.
+5. [Dynatrace](https://github.com/carolinenakaye/BE-Smart-Hack/blob/master/Sponsors/Dynatrace.pdf) - Dynatrace provides application performance management, artificial intelligence for operations, cloud infrastructure monitoring, and digital experience management, with products for the information technology departments and digital business owners of medium and large businesses.
 
 6. [Ntelicor](https://ntelicor.com) - Ntelicor is an IT Staffing and Solutions company.
