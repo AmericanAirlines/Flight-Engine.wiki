@@ -32,6 +32,6 @@ One lucky team will be invited to participate in _Hack Wars 7_, an American Airl
 ### So you think you can fly?
 Want to have some fun while getting a chance to win some awesome prizes? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
 
-- First Place: _Arriving Soon_
-- Second Place: _Arriving Soon_
-- Third Place: _Arriving Soon_
+- First Place: $75 Amazon Gift Card
+- Second Place: $50 Amazon Gift Card
+- Third Place: $25 Amazon Gift Card
