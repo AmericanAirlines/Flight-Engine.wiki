@@ -15,7 +15,7 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 * **25%**  - API Utilization (use [our Flight Engine](../) or some other source of data)
 
 ## Prizes
-Each team member (max 4 members) from the top three teams will receive prizes according to the following:
+Each team member (max 5 members) from the top three teams will receive prizes according to the following:
 * **1st Place** - 50,000 AAdvantage Miles<sup>1</sup>
 * **2nd Place** - 35,000 AAdvantage Miles<sup>1</sup>
 * **3rd Place** - 25,000 AAdvantage Miles<sup>1</sup>
