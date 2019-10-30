@@ -12,15 +12,17 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 * **25%** - Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
 * **25%** - Look and Feel
 * **25%** - Functionality
-* **25%**  - API Utilization (use [our Flight Engine](../) or some other source or data)
+* **25%**  - API Utilization (use [our Flight Engine](../) or some other source of data)
 
 ## Prizes
 Each team member (max 4 members) from the top three teams will receive prizes according to the following:
-* **1st Place** - 50,000 AAdvantage Miles
-* **2nd Place** - 35,000 AAdvantage Miles
-* **3rd Place** - 25,000 AAdvantage Miles
+* **1st Place** - 50,000 AAdvantage Miles<sup>1</sup>
+* **2nd Place** - 35,000 AAdvantage Miles<sup>1</sup>
+* **3rd Place** - 25,000 AAdvantage Miles<sup>1</sup>
 
-> _To see where your miles can take you, visit the [Flight Award Chart](https://www.aa.com/i18n/aadvantage-program/miles/redeem/award-travel/flight-award-chart.jsp)_
+_To see where your miles can take you, visit the [Flight Award Chart](https://www.aa.com/i18n/aadvantage-program/miles/redeem/award-travel/flight-award-chart.jsp)_
+
+><sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above.
 
 <br/>
 
