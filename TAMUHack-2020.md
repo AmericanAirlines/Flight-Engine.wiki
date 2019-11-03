@@ -9,10 +9,10 @@ Thousands of people fly American each and every day. This awesome responsibility
 Attendees and hacks must adhere to **all** event rules and policies. We reserve the right to perform a technical inspection for any hack.
 
 ## Judging Criteria
-* **25%** - Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
-* **25%** - Look and Feel
-* **25%** - Functionality
-* **25%**  - API Utilization (use [our Flight Engine](../) or some other source of data)
+* Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
+* Look and Feel
+* Functionality
+* API Utilization (use [our Flight Engine](../) or some other source of data)
 
 ## Prizes
 Each team member from the top three teams will receive prizes according to the following:
