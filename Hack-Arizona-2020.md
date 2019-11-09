@@ -29,8 +29,12 @@ _To see where your miles can take you, visit the [Flight Award Chart](https://ww
 <!-- ### HackWars Invitation
 One lucky team will be invited to participate in _Hack Wars 7_, an American Airlines internal hackathon in Dallas, Texas in June 2020 with approximately 1,000 AA participants and 50 top-tier sponsors. Invitees will be partnered with AA employees in teams of 10 with the potential to win incredible prizes based on hack idea, technical complexity, and sponsor API utilization. Free flights and accommodation for the event accompany an invitation. -->
 
-<!-- ### So you think you can fly?
+### So you think you can fly?
 Want to have some fun while getting a chance to win some awesome prizes? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
+
+- First Place: **$75 Amazon Gift Card**
+- Second Place: **$50 Amazon Gift Card**
+- Third Place: **$25 Amazon Gift Card**
 
 - First Place: _Arriving Soon_
 - Second Place: _Arriving Soon_
