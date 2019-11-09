@@ -16,9 +16,9 @@ Attendees and hacks must adhere to **all** [Hack Arizona](https://hackarizona.or
 
 ## Prizes
 Each team member (max 4 members) from the top three teams will receive prizes according to the following:
-* **1st Place** - 100K, two round trip international<sup>1</sup>
-* **2nd Place** - 50K, one round trip international or two round trip within US<sup>1</sup>
-* **3rd Place** - 25K, one round trip US<sup>1</sup>
+* **1st Place** - 100,000 miles, two round trip international<sup>1</sup>
+* **2nd Place** - 50,000 miles, one round trip international or two round trip within US<sup>1</sup>
+* **3rd Place** - 25,000 miles, one round trip US<sup>1</sup>
 
 _To see where your miles can take you, visit the [Flight Award Chart](https://www.aa.com/i18n/aadvantage-program/miles/redeem/award-travel/flight-award-chart.jsp)_
 
