@@ -35,7 +35,3 @@ Want to have some fun while getting a chance to win some awesome prizes? Check o
 - First Place: **$75 Amazon Gift Card**
 - Second Place: **$50 Amazon Gift Card**
 - Third Place: **$25 Amazon Gift Card**
-
-- First Place: _Arriving Soon_
-- Second Place: _Arriving Soon_
-- Third Place: _Arriving Soon_ -->
