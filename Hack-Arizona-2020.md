@@ -15,14 +15,16 @@ Attendees and hacks must adhere to **all** [Hack Arizona](https://hackarizona.or
 * API Utilization (use [our Flight Engine](../) or some other source of data)
 
 ## Prizes
-Each team member from the top three teams will receive prizes according to the following:
-* **1st Place** - _Arriving Soon_
-* **2nd Place** - _Arriving Soon_
-* **3rd Place** - _Arriving Soon_
+Each team member (max 4 members) from the top three teams will receive prizes according to the following:
+* **1st Place** - 100K, two round trip international<sup>1</sup>
+* **2nd Place** - 50K, one round trip international or two round trip within US<sup>1</sup>
+* **3rd Place** - 25K, one round trip US<sup>1</sup>
 
-<!-- <sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above. -->
+_To see where your miles can take you, visit the [Flight Award Chart](https://www.aa.com/i18n/aadvantage-program/miles/redeem/award-travel/flight-award-chart.jsp)_
 
-<!-- <br/> -->
+><sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above.
+
+<br/>
 
 <!-- ### HackWars Invitation
 One lucky team will be invited to participate in _Hack Wars 7_, an American Airlines internal hackathon in Dallas, Texas in June 2020 with approximately 1,000 AA participants and 50 top-tier sponsors. Invitees will be partnered with AA employees in teams of 10 with the potential to win incredible prizes based on hack idea, technical complexity, and sponsor API utilization. Free flights and accommodation for the event accompany an invitation. -->
