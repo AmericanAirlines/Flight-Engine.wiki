@@ -14,7 +14,7 @@ We're big on attending hackathons, sharing our tech, and helping students have a
 - [Hack Arizona](Hack-Arizona-2020) 
 
 ### 2019
-- [HackUTD](HackUTD-2019) 
+- [HackUTD](HackUTD-2019) ✅
 - [HackTX](HackTX-2019) ✅
 - [BE Smart](BE-Smart-2019) ✅
 - [TAMUHack](TAMUHack-2019) ✅
