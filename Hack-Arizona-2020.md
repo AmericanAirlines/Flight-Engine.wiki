@@ -3,13 +3,13 @@
 </p>
 
 # Hack Arizona Challenge
-Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the customer travel experience, boost operational efficiences and employee performance (baggage handling, gate agents, etc.), or enhance American's brand image with your innovative hacks!
+Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the customer travel experience, boost operational efficiency and employee performance (baggage handling, gate agents, etc.), or enhance American's brand image with your innovative hacks!
 
 ## General Rules
-Attendees and hacks must adhere to **all** [Hack Arizona](https://hackarizona.org/) rules and policies. We reserve the right to perform a technical inspection for any hack.
+Attendees and hacks must adhere to **all** [Hack Arizona](https://hackaz.io/) rules and policies. We reserve the right to perform a technical inspection for any hack.
 
 ## Judging Criteria
-* Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
+* Likelihood of your app improving customer experience, boosting operational efficiency and employee performance, or enhancing brand image
 * Look and Feel
 * Functionality
 * API Utilization (use [our Flight Engine](../) or some other source of data)
