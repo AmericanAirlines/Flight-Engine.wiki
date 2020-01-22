@@ -13,23 +13,21 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 * Look and Feel
 * Functionality
 * API Utilization (use [our Flight Engine](../) or some other source of data)
+* BONUS POINTS will be awarded for pitching your idea to our team (must use the Slack app to schedule a time to chat with our team)
 
 ## Prizes
 Each team member from the top three teams will receive prizes according to the following:
-* **1st Place** - _Arriving Soon_
-* **2nd Place** - _Arriving Soon_
-* **3rd Place** - _Arriving Soon_
+* **1st Place** - 50,000 miles, one round trip international<sup>1</sup>
+* **2nd Place** - 35,000 miles, one round trip in the US<sup>1</sup>
+* **3rd Place** - 25,000 miles, one round trip in the US<sup>1</sup>
 
 <!-- <sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above. -->
 
 <br/>
 
-<!-- ### HackWars Invitation
-One lucky team will be invited to participate in _Hack Wars 7_, an American Airlines internal hackathon in Dallas, Texas in June 2020 with approximately 1,000 AA participants and 50 top-tier sponsors. Invitees will be partnered with AA employees in teams of 10 with the potential to win incredible prizes based on hack idea, technical complexity, and sponsor API utilization. Free flights and accommodation for the event accompany an invitation. -->
-
 ### So you think you can fly?
 Want to have some fun while getting a chance to win some awesome prizes? Check out our paper airplane contest: [So you think you can fly?](So-You-Think-You-Can-Fly%3F-✈%EF%B8%8F)
 
-- First Place: _Arriving Soon_
-- Second Place: _Arriving Soon_
-- Third Place: _Arriving Soon_
+- First Place: **$75 Amazon Gift Card**
+- Second Place: **$50 Amazon Gift Card**
+- Third Place: **$25 Amazon Gift Card**
