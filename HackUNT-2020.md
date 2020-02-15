@@ -16,7 +16,7 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 * BONUS POINTS will be awarded for pitching your idea to our team (must use the Slack app to schedule a time to chat with our team)
 
 ## Prizes
-Each team member will receive prizes according to the following:
+Each team member (max 4) will receive prizes according to the following:
 
 * **1st Place** - 50,000 miles, one round trip international<sup>1</sup>	
 
