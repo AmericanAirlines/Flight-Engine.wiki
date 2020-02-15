@@ -17,8 +17,7 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 
 ## Prizes
 Each team member from the top three teams will receive prizes according to the following:
-* **1st Place** - 50,000 miles, one round trip international<sup>1</sup>
-* **2nd Place** - 35,000 miles, one round trip in the US<sup>1</sup>
-* **3rd Place** - 25,000 miles, one round trip in the US<sup>1</sup>
+
+**Prize information coming soon**
 
 <!-- <sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above. -->
