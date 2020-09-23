@@ -2,7 +2,7 @@
 <img src ="https://www.aa.com/content/images/chrome/rebrand/aa-logo.png">
 </p>
 
-# HackUNT Challenge
+# BE Smart 2020 Challenge
 Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the customer travel experience, boost operational efficiences and employee performance (baggage handling, gate agents, etc.), or enhance American's brand image with your innovative hacks!
 
 ## General Rules
