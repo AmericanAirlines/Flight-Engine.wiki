@@ -16,7 +16,7 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 * BONUS POINTS will be awarded for pitching your idea to our team (must use the Slack app to schedule a time to chat with our team)
 
 ## Prizes
-Each team member (max 4) will receive prizes according to the following:
+Each team member (max 5) will receive prizes according to the following:
 
 #### TBD - Check back for prize info
 
