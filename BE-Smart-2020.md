@@ -18,6 +18,6 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 ## Prizes
 Each team member (max 4) will receive prizes according to the following:
 
-* **1st Place** - 50,000 miles, one round trip international<sup>1</sup>
+#### TBD - Check back for prize info
 
 <!-- <sup>1</sup> Nominal service fee for booking travel is not included. Miles must be redeemed in the *MileSAAver* category of service to obtain tickets to the regions mentioned above. -->
