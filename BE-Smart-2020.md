@@ -16,7 +16,7 @@ Thousands of people fly American each and every day. This awesome responsibility
 ## General Rules
 Attendees and hacks must adhere to **all** event rules and policies. We reserve the right to perform a technical inspection for any hack.
 
-## American Airlines Judging Criteria
+## Judging Criteria
 * Likelihood of your app improving customer experience, boosting operational efficiences and employee performance, or enhancing brand image
 * Look and Feel
 * Functionality
