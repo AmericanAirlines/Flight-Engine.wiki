@@ -13,6 +13,11 @@ During this hack, students will be introduced to talent teams from American Airl
 # American Airlines Challenge
 Thousands of people fly American each and every day. This awesome responsibility opens the door to incredible opportunities. Help us elevate the customer travel experience, boost operational efficiences and employee performance (baggage handling, gate agents, etc.), or enhance American's brand image with your innovative hacks!
 
+**Imagine _Travel 2.0_**: design and build new apps to improve the future travel experience for our customers, our employees, or both. 
+- How might the customer experience improve while considering ongoing or future pandemics?
+- Which new Partner technologies can be used to make a more seamless future travel experience?
+- How can the solution impact the greatest number of customers and/or our employees?
+
 ## General Rules
 Attendees and hacks must adhere to **all** event rules and policies. We reserve the right to perform a technical inspection for any hack.
 
