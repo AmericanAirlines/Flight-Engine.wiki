@@ -25,7 +25,7 @@ Attendees and hacks must adhere to **all** event rules and policies. We reserve 
 * **Purpose** - Does your app solve a problem for travelers and/or airline employees?
 * **Look and Feel** - Was your app designed well? Is it intuitive?
 * **Functionality** - Does your app actually work?
-* **Partner Tech** - Does your integrate with partner technology? (Try to include at least ONE partner API/Service/SDK or use our [Flight Engine API](https://github.com/AmericanAirlines/Flight-Engine))
+* **Partner Tech** - Does your app integrate with partner technology? (Try to include at least ONE partner API/Service/SDK or use our [Flight Engine API](https://github.com/AmericanAirlines/Flight-Engine))
 
 ## Prizes
 Each team member (max 5) will receive prizes according to the following:
