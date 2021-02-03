@@ -10,7 +10,7 @@
 We're big on attending hackathons, sharing our tech, and helping students have an amazing time. We update this page periodically with a list of our future events. Come join us for a chance to meet our team, learn more about what we do, and win some great prizes!
 
 ### 2021
-- [TAMUHack](TAMUHack-2021) 🔜
+- [TAMUHack](TAMUHack-2021) ✅
 
 ### 2020
 - [BE Smart 2020](BE-Smart-2020) ✅
